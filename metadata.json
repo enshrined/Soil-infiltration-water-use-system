@@ -1,0 +1,5 @@
+{
+  "name": "Soil 2D Infiltration Simulator",
+  "description": "A professional tool for simulating and visualizing 2D soil water infiltration based on Van Genuchten-Mualem parameters. It calculates volumetric water content at specific horizontal and vertical coordinates.",
+  "requestFramePermissions": []
+}
